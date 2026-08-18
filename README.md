@@ -1,3 +1,5 @@
+
+
 <div align="center">
   <img src="assets/hero.svg" alt="周星驰.skill - 无厘头喜剧创作系统" width="100%" />
 
@@ -175,6 +177,8 @@ python -m unittest discover -s tests -v
 ```powershell
 python scripts\evaluate_output.py --input output.txt --mode script
 ```
+
+若评分表包含硬失败，命令返回退出码 2；否则返回 0。
 
 使用操作者合法获得的参考文本检查潜在近似表达：
 
